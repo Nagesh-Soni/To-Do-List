@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="stats-container">
+        <div class="details">
+            <h1>ToDo App</h1>
+            <p>Keep it up</p>
+            <div id="progressBar">
+                <div id="progress"></div>
+            </div>
+        </div>
+        <div class="stats-number">
+            <p id="number">2 / 4</p>
+        </div>
+    </div>
+
+    <!-- INPUT -->
+    <form>
+        <input id="taskinp" type="text" placeholder="Enter your task" autocomplete="off">
+        <button id="newTask" type="submit">+</button>
+    </form>
+
+    <!-- TASK LIST -->
+    <ul id="task-list" class="task-list">
+
+        <!-- Example Task -->
+        <li class="task-item">
+            <input type="checkbox">
+            <span>Learn JavaScript</span>
+            <button class="delete-btn">✖</button>
+        </li>
+
+    </ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
